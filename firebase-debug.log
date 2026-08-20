@@ -1,0 +1,61 @@
+[debug] [2026-08-20T16:54:12.569Z] ----------------------------------------------------------------------
+[debug] [2026-08-20T16:54:12.571Z] Command:       /opt/homebrew/Cellar/node/23.11.0/bin/node /opt/homebrew/bin/firebase init
+[debug] [2026-08-20T16:54:12.571Z] CLI Version:   15.22.1
+[debug] [2026-08-20T16:54:12.571Z] Platform:      darwin
+[debug] [2026-08-20T16:54:12.571Z] Node Version:  v23.11.0
+[debug] [2026-08-20T16:54:12.572Z] Detected Agent: unknown
+[debug] [2026-08-20T16:54:12.572Z] Time:          Thu Aug 20 2026 23:54:12 GMT+0700 (Indochina Time)
+[debug] [2026-08-20T16:54:12.572Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-08-20T16:54:12.573Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/exaedge-build2/Downloads/ninotek/website
+
+[debug] [2026-08-20T16:54:13.933Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-08-20T16:54:13.933Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Account Setup
+[info] 
+[info] Which account do you want to use for this project? Choose an account or add a new one now
+[info] 
+[debug] [2026-08-20T16:54:28.469Z] setProjectAccount(/Users/exaedge-build2/Downloads/ninotek/website, trieu.lth@gmail.com)
+[info] 
+[info] ✔  Using account: trieu.lth@gmail.com 
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-08-20T16:54:30.295Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-20T16:54:30.295Z] > authorizing via signed-in user (trieu.lth@gmail.com)
+[debug] [2026-08-20T16:54:30.296Z] Checked if tokens are valid: false, expires at: 1785138062368
+[debug] [2026-08-20T16:54:30.296Z] Checked if tokens are valid: false, expires at: 1785138062368
+[debug] [2026-08-20T16:54:30.296Z] > refreshing access token with scopes: []
+[debug] [2026-08-20T16:54:30.297Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-08-20T16:54:30.297Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-20T16:54:30.490Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-08-20T16:54:30.490Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-20T16:54:30.505Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-08-20T16:54:31.275Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-08-20T16:54:31.276Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-08-20T16:54:36.871Z] Checked if tokens are valid: true, expires at: 1787248469490
+[debug] [2026-08-20T16:54:36.871Z] Checked if tokens are valid: true, expires at: 1787248469490
+[debug] [2026-08-20T16:54:36.871Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/ninotek-203b8 [none]
+[debug] [2026-08-20T16:54:37.263Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/ninotek-203b8 200
+[debug] [2026-08-20T16:54:37.263Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/ninotek-203b8 {"projectId":"ninotek-203b8","projectNumber":"74000965579","displayName":"ninotek","name":"projects/ninotek-203b8","resources":{"hostingSite":"ninotek-203b8"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_daeadbc4-44d3-4122-9cfb-1267bb764894"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
